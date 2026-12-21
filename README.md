@@ -8,6 +8,8 @@ Grass√s is a team of teenagers building a 150g battlebot. We strive to bring p
 We made this team because we thought battlebots was a fun game. As we started to plan, we found that there are many hurdles to make a good bot. Those hurdles shaped us into the team we are now.
 
 ## 3D Design
+here are the 3d files! 
+[3D Files](https://github.com/Kacafly10/gr-battlebots/tree/e8a1f24c62e3f9225600b57a59403a491f26ee91/3d%20files)
 
 ## EDA
 - Robot Controller
