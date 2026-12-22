@@ -1,18 +1,18 @@
-Name,Qty,Price,Subtotal,Link,Note
-2s LiPo,1,"Rp141,000.00","Rp141,000.00",https://tk.tokopedia.com/ZSGnf6Js5/,
-N20 Motor 500RPM,2,"Rp42,000.00","Rp84,000.00",https://tk.tokopedia.com/ZSGnyEXor/,
-ESP32-S2 Mini,1,"Rp54,000.00","Rp54,000.00",https://tk.tokopedia.com/ZSGnPM4aT/,
-ESP32-C3 Super Mini,2,"Rp39,500.00","Rp79,000.00",https://tk.tokopedia.com/ZSGnfVmsK/,Got 1 but broke. getting 1 more.
-ESC 2s Brushed,2,"Rp44,000.00","Rp88,000.00",https://tk.tokopedia.com/ZSGnyoQBD/,
-BLDC 1806,1,"Rp95,000.00","Rp95,000.00",https://tk.tokopedia.com/ZSGnfJFT3/,
-ESC Brushless,1,"Rp28,000.00","Rp28,000.00",https://tk.tokopedia.com/ZSGnyKV2q/,
-Micro Buck convert,1,"Rp8,300.00","Rp8,300.00",https://tk.tokopedia.com/ZSGnmeCX5/,
-Micro Buck convert,2,"Rp13,977.00","Rp27,954.00",https://tk.tokopedia.com/ZSGnatvDm/,Instant
-Weapon-Spinner(laser cut),1,"Rp180,000.00","Rp180,000.00",https://lasercutdepok.com/,
-Epoxy Adhesive,1,"Rp11,000.00","Rp11,000.00",https://tk.tokopedia.com/ZSGnffkGV/,
-Bolts 1mm,2,"Rp8,000.00","Rp16,000.00",https://tk.tokopedia.com/ZSGnfnYuR/,
-Tire rubber,2,"Rp5,000.00","Rp10,000.00",https://tk.tokopedia.com/ZSGnfWPMd/,
-3D Prints,1,"Rp12,000.00","Rp12,000.00",https://tk.tokopedia.com/ZSGnfpYLs/,"cus i bought the filament(1kg)
+Name,Qty,Price(USD),Subtotal(USD),Price(IDR),Subtotal(IDR),Link,Note
+2s LiPo,1,$7.66,$7.66,"Rp141,000.00","Rp141,000.00",https://tk.tokopedia.com/ZSGnf6Js5/,
+N20 Motor 500RPM,2,$2.28,$4.56,"Rp42,000.00","Rp84,000.00",https://tk.tokopedia.com/ZSGnyEXor/,
+ESP32-S2 Mini,1,$2.93,$2.93,"Rp54,000.00","Rp54,000.00",https://tk.tokopedia.com/ZSGnPM4aT/,
+ESP32-C3 Super Mini,2,$2.15,$4.29,"Rp39,500.00","Rp79,000.00",https://tk.tokopedia.com/ZSGnfVmsK/,Got 1 but broke. getting 1 more.
+ESC 2s Brushed,2,$2.39,$4.78,"Rp44,000.00","Rp88,000.00",https://tk.tokopedia.com/ZSGnyoQBD/,
+BLDC 1806,1,$5.16,$5.16,"Rp95,000.00","Rp95,000.00",https://tk.tokopedia.com/ZSGnfJFT3/,
+ESC Brushless,1,$1.52,$1.52,"Rp28,000.00","Rp28,000.00",https://tk.tokopedia.com/ZSGnyKV2q/,
+Micro Buck convert,1,$0.45,$0.45,"Rp8,300.00","Rp8,300.00",https://tk.tokopedia.com/ZSGnmeCX5/,
+Micro Buck convert,2,$0.76,$1.52,"Rp13,977.00","Rp27,954.00",https://tk.tokopedia.com/ZSGnatvDm/,Instant
+Weapon-Spinner(laser cut),1,$9.78,$9.78,"Rp180,000.00","Rp180,000.00",https://lasercutdepok.com/,
+Epoxy Adhesive,1,$0.60,$0.60,"Rp11,000.00","Rp11,000.00",https://tk.tokopedia.com/ZSGnffkGV/,
+Bolts 1mm,2,$0.43,$0.87,"Rp8,000.00","Rp16,000.00",https://tk.tokopedia.com/ZSGnfnYuR/,
+Tire rubber,2,$0.27,$0.54,"Rp5,000.00","Rp10,000.00",https://tk.tokopedia.com/ZSGnfWPMd/,
+3D Prints,1,$0.65,$0.65,"Rp12,000.00","Rp12,000.00",https://tk.tokopedia.com/ZSGnfpYLs/,"cus i bought the filament(1kg)
 like rp200k and only used 60gr"
-Shipping(Buck Converters),,"Rp22,046.00","Rp22,046.00",,we had to use instant cus of time
-,,,"Rp856,300.00",,
+Shipping(Buck Converters),,$1.20,$1.20,"Rp22,046.00","Rp22,046.00",,we had to use instant cus of time
+,,,$46.53,,"Rp856,300.00",,
